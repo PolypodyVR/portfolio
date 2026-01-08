@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Karol Wieczorkiewicz | Game Director & Art Director</title>
+    <meta name="description" content="Portfolio of Karol Wieczorkiewicz - Game Director and Art Director. Creator of Metal Eden and Ruiner.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0a0a0a',
+                        darker: '#050505',
+                        light: '#ffffff',
+                        muted: '#888888',
+                        accent: '#ff3d00',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-light">
+
+    <!-- Password Overlay -->
+    <div id="password-overlay" class="fixed inset-0 z-[9999] bg-darker flex items-center justify-center hidden">
+        <div class="text-center max-w-md px-6">
+            <h1 class="font-display text-4xl md:text-5xl font-bold mb-4 tracking-tight">PORTFOLIO</h1>
+            <p class="text-muted mb-8 text-sm tracking-wide">Enter password to continue</p>
+            <form id="password-form" class="space-y-4">
+                <input
+                    type="password"
+                    id="password-input"
+                    class="w-full bg-transparent border-b-2 border-muted/30 focus:border-light py-3 px-0 text-center text-lg tracking-widest outline-none transition-colors"
+                    placeholder="* * * * * *"
+                    autocomplete="off"
+                >
+                <button type="submit" class="w-full py-4 bg-light text-dark font-semibold tracking-wider hover:bg-muted transition-colors">
+                    ENTER
+                </button>
+            </form>
+            <p id="password-error" class="text-red-500 mt-4 text-sm hidden">Incorrect password</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-[1800px] mx-auto px-6 md:px-12 py-6 flex items-center justify-between">
+            <a href="#hero" class="font-display text-xl font-bold tracking-tight">KW</a>
+
+            <div class="hidden md:flex items-center gap-12">
+                <a href="#work" class="nav-link text-sm tracking-wide text-muted hover:text-light transition-colors">PROJECTS</a>
+                <a href="#about" class="nav-link text-sm tracking-wide text-muted hover:text-light transition-colors">ABOUT</a>
+                <a href="#contact" class="nav-link text-sm tracking-wide text-muted hover:text-light transition-colors">CONTACT</a>
+            </div>
+
+            <button id="menu-toggle" class="md:hidden w-8 h-8 flex flex-col justify-center gap-1.5">
+                <span class="w-full h-0.5 bg-light transition-all"></span>
+                <span class="w-full h-0.5 bg-light transition-all"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-darker hidden">
+        <div class="flex flex-col items-center justify-center h-full gap-8">
+            <a href="#work" class="mobile-link font-display text-4xl font-bold tracking-tight">PROJECTS</a>
+            <a href="#about" class="mobile-link font-display text-4xl font-bold tracking-tight">ABOUT</a>
+            <a href="#contact" class="mobile-link font-display text-4xl font-bold tracking-tight">CONTACT</a>
+        </div>
+    </div>
+
+    <!-- Hero Section with Background Video -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Video -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-dark/60 z-10"></div>
+            <iframe
+                src="https://player.vimeo.com/video/1107707614?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1"
+                class="absolute w-[177.77vh] min-w-full h-[56.25vw] min-h-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                frameborder="0"
+                allow="autoplay; fullscreen"
+            ></iframe>
+        </div>
+
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-dark/30 via-transparent to-dark z-10"></div>
+
+        <div class="relative z-20 text-center px-6 max-w-5xl">
+            <p class="text-muted text-sm md:text-base tracking-[0.3em] mb-6 animate-fade-up">GAME DIRECTOR & ART DIRECTOR</p>
+            <h1 class="font-display text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold tracking-tighter leading-none mb-8 animate-fade-up animation-delay-1">
+                KAROL<br>WIECZORKIEWICZ
+            </h1>
+            <p class="text-muted text-lg md:text-xl max-w-2xl mx-auto mb-12 animate-fade-up animation-delay-2">
+                Creating unique game worlds. Former Creative Director at Reikon Games.
+                Currently working on Metal Eden at Blindflug Studios.
+            </p>
+            <a href="#work" class="inline-flex items-center gap-3 text-sm tracking-wider border border-light/20 px-8 py-4 hover:bg-light hover:text-dark transition-all animate-fade-up animation-delay-3">
+                VIEW PROJECTS
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+            <div class="w-6 h-10 border-2 border-light/30 rounded-full flex justify-center pt-2">
+                <div class="w-1 h-2 bg-light/50 rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="py-24 md:py-32">
+        <div class="max-w-[1800px] mx-auto px-6 md:px-12">
+
+            <div class="mb-16 md:mb-24">
+                <p class="text-muted text-sm tracking-[0.3em] mb-4">01 / PROJECTS</p>
+                <h2 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight">SELECTED WORK</h2>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- METAL EDEN -->
+            <!-- ============================================ -->
+            <article class="project mb-32 md:mb-48">
+
+                <!-- Header -->
+                <div class="mb-12">
+                    <span class="text-accent text-sm tracking-wider font-medium">CURRENTLY IN PRODUCTION</span>
+                    <img src="images/metal-eden-logo.png" alt="Metal Eden" class="h-16 md:h-20 lg:h-24 mt-4 mb-6">
+                    <p class="text-muted text-xl max-w-3xl">
+                        An adrenaline-fueled sci-fi FPS exploring a world where humanity's consciousness has transcended the flesh, now residing within robots.
+                    </p>
+                </div>
+
+                <!-- Press Reviews -->
+                <div class="mb-12 p-8 border border-light/10 bg-light/5">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">CRITICAL ACCLAIM</h4>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"A gorgeous palette of vibrancy and a wonderful use of contrast. The art team deserves full praise."</p>
+                            <cite class="text-muted text-sm">— Analog Stick Gaming</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"Bold, stylish, and relentless in its commitment to fast-paced action and stunning visuals."</p>
+                            <cite class="text-muted text-sm">— G Style Magazine</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"A standout title that blends old-school sensibilities with gorgeous modern graphics."</p>
+                            <cite class="text-muted text-sm">— CGMagazine</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"Every corridor, city skyline, and rail sequence is detailed, balancing neon glows with grim industrial shadows."</p>
+                            <cite class="text-muted text-sm">— Expert Game Reviews</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"A cyberpunk dystopian arena shooter drenched in the brilliance of the same aesthetic that made Ruiner a visual feast."</p>
+                            <cite class="text-muted text-sm">— GameSpew</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"The setting feels alive, dangerous, and hypnotic all at once."</p>
+                            <cite class="text-muted text-sm">— XboxEra</cite>
+                        </blockquote>
+                    </div>
+                </div>
+
+                <!-- Main Trailer -->
+                <div class="relative aspect-video mb-12 bg-darker">
+                    <iframe
+                        src="https://player.vimeo.com/video/1107707614?h=&title=0&byline=0&portrait=0"
+                        class="absolute inset-0 w-full h-full"
+                        frameborder="0"
+                        allow="autoplay; fullscreen; picture-in-picture"
+                        allowfullscreen
+                    ></iframe>
+                </div>
+
+                <!-- Project Info Grid -->
+                <div class="grid lg:grid-cols-3 gap-12 mb-16">
+
+                    <!-- Role & Responsibilities -->
+                    <div>
+                        <h4 class="text-sm tracking-[0.3em] text-accent mb-6">ROLE & RESPONSIBILITIES</h4>
+                        <ul class="space-y-3 text-light/80">
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Game Director</strong> - defining game vision, mechanics and core gameplay loop</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Art Director</strong> - establishing artistic direction, overseeing all visual aspects</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Creative Lead</strong> - coordinating design, art and narrative teams</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>World Building</strong> - designing lore, backstory of Moebius world</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Level Design Direction</strong> - overseeing level structure and gameplay flow</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Process -->
+                    <div>
+                        <h4 class="text-sm tracking-[0.3em] text-accent mb-6">CREATIVE PROCESS</h4>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            Metal Eden's production began with a deep analysis of what makes shooting in FPS games satisfying. We spent the first months prototyping core mechanics - the Core "hijacking" system and dynamic combat.
+                        </p>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            Art direction evolved through hundreds of iterations. We wanted to create a world that's simultaneously beautiful and unsettling - where technology and organics intertwine in unexpected ways.
+                        </p>
+                        <p class="text-light/80 leading-relaxed">
+                            Finding the balance between intense action and moments of exploration and atmosphere building was crucial. Each level goes through 15-20 iterations before reaching the final version.
+                        </p>
+                    </div>
+
+                    <!-- Challenges -->
+                    <div>
+                        <h4 class="text-sm tracking-[0.3em] text-accent mb-6">CHALLENGES</h4>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            <strong>Scaling the vision:</strong> Transforming an ambitious concept into a game that a small team can deliver without quality compromises. This required creative solutions and smart scope management.
+                        </p>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            <strong>Innovative gameplay:</strong> The Core hijacking system had to be intuitive yet offer strategic depth. Dozens of prototypes and playtests helped us find the sweet spot.
+                        </p>
+                        <p class="text-light/80 leading-relaxed">
+                            <strong>Visual identity:</strong> Creating a unique sci-fi aesthetic that stands out in a market full of generic futuristic shooters.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Additional Trailers -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">TRAILERS</h4>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="relative aspect-video bg-darker">
+                            <iframe
+                                src="https://player.vimeo.com/video/1107707614?h=&title=0&byline=0&portrait=0"
+                                class="absolute inset-0 w-full h-full"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="relative aspect-video bg-darker">
+                            <iframe
+                                src="https://player.vimeo.com/video/1111302885?h=&title=0&byline=0&portrait=0"
+                                class="absolute inset-0 w-full h-full"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="relative aspect-video bg-darker">
+                            <iframe
+                                src="https://player.vimeo.com/video/1114790592?h=&title=0&byline=0&portrait=0"
+                                class="absolute inset-0 w-full h-full"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full Walkthrough -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">FULL GAME WALKTHROUGH</h4>
+                    <div class="relative aspect-video bg-darker">
+                        <iframe
+                            src="https://player.vimeo.com/video/1127484977?h=&title=0&byline=0&portrait=0"
+                            class="absolute inset-0 w-full h-full"
+                            frameborder="0"
+                            allow="autoplay; fullscreen; picture-in-picture"
+                            allowfullscreen
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Screenshots Gallery -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">GALLERY</h4>
+                    <div class="media-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-3">
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-01.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-02.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-03.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-04.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-05.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-06.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-07.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-08.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-01.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-02.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-03.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-04.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-05.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-06.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-07.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/metal-eden-08.jpg" alt="Metal Eden Screenshot" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Stats -->
+                <div class="mb-12 p-8 bg-light/5">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">GAME SCOPE</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">9</p>
+                            <p class="text-muted text-sm mt-1">MISSIONS</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">8</p>
+                            <p class="text-muted text-sm mt-1">UNIQUE LOCATIONS</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">10-13h</p>
+                            <p class="text-muted text-sm mt-1">PLAYTIME</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">4</p>
+                            <p class="text-muted text-sm mt-1">DIFFICULTY MODES</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- My Contributions -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">MY DIRECT CONTRIBUTIONS</h4>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="p-6 border border-light/10">
+                            <h5 class="font-medium text-lg mb-3">Lighting Design</h5>
+                            <p class="text-muted text-sm leading-relaxed">
+                                All lighting in the game was designed and directed by me. Every mood, atmosphere, and visual storytelling moment through light was crafted under my direct supervision.
+                            </p>
+                        </div>
+                        <div class="p-6 border border-light/10">
+                            <h5 class="font-medium text-lg mb-3">Environment Concepts</h5>
+                            <p class="text-muted text-sm leading-relaxed">
+                                Most environments were built based on my original concepts. From initial sketches to final implementation, I guided the visual direction of each location.
+                            </p>
+                        </div>
+                        <div class="p-6 border border-light/10">
+                            <h5 class="font-medium text-lg mb-3">Visual Identity</h5>
+                            <p class="text-muted text-sm leading-relaxed">
+                                Established the complete visual language of the game - color palettes, material definitions, and the unique sci-fi aesthetic that defines Metal Eden.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission Showcase -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">ALL MISSIONS</h4>
+
+                    <!-- Mission 0 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 0: CRASH COURSE</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-01.jpg" alt="Crash Course" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-02.jpg" alt="Crash Course" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-03.jpg" alt="Crash Course" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-04.jpg" alt="Crash Course" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 1 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 1: PARADISE LOST</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-05.jpg" alt="Paradise Lost" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-06.jpg" alt="Paradise Lost" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-07.jpg" alt="Paradise Lost" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-08.jpg" alt="Paradise Lost" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 2 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 2: SAND TRAP</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-01.jpg" alt="Sand Trap" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-03.jpg" alt="Sand Trap" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-05.jpg" alt="Sand Trap" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-07.jpg" alt="Sand Trap" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 3 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 3: INHERENT DECEIT</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-02.jpg" alt="Inherent Deceit" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-04.jpg" alt="Inherent Deceit" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-06.jpg" alt="Inherent Deceit" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-08.jpg" alt="Inherent Deceit" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 4 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 4: THE PARASITE</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-01.jpg" alt="The Parasite" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-02.jpg" alt="The Parasite" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-05.jpg" alt="The Parasite" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-06.jpg" alt="The Parasite" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 5 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 5: FORBIDDEN SCIENCE</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-03.jpg" alt="Forbidden Science" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-04.jpg" alt="Forbidden Science" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-07.jpg" alt="Forbidden Science" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-08.jpg" alt="Forbidden Science" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 6 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 6: HEART OF IT ALL</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-01.jpg" alt="Heart of it All" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-04.jpg" alt="Heart of it All" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-05.jpg" alt="Heart of it All" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-08.jpg" alt="Heart of it All" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 7 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 7: CRUEL INTENTIONS</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-02.jpg" alt="Cruel Intentions" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-03.jpg" alt="Cruel Intentions" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-06.jpg" alt="Cruel Intentions" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-07.jpg" alt="Cruel Intentions" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 8 -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MISSION 8: RECONCILIATION</h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-01.jpg" alt="Reconciliation" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-02.jpg" alt="Reconciliation" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-03.jpg" alt="Reconciliation" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="images/metal-eden-04.jpg" alt="Reconciliation" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Publisher Collaboration -->
+                <div class="mb-12 p-8 border border-accent/30 bg-accent/5">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">PUBLISHER COLLABORATION</h4>
+                    <p class="text-light/80 leading-relaxed">
+                        <strong>Deep Silver Marketing Partnership:</strong> Throughout the production of Metal Eden, I worked closely with Deep Silver's marketing team on all promotional materials. This included directing key art creation, trailer cinematography, screenshot selection, and establishing visual guidelines for all marketing assets. The collaboration ensured that the game's unique visual identity was consistently represented across all promotional channels, from announcement trailers to store page assets.
+                    </p>
+                </div>
+
+                <!-- Team Collaboration -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">TEAM COLLABORATION</h4>
+                    <p class="text-light/80 leading-relaxed mb-8 max-w-3xl">
+                        Metal Eden was created through close collaboration with an incredibly talented team. As Game Director and Art Director, I worked directly with these key contributors:
+                    </p>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Federico Carneiro</h5>
+                            <p class="text-accent text-sm mb-3">Lead Environment Artist</p>
+                            <p class="text-muted text-sm">Transformed my concepts into stunning 3D environments. His technical expertise brought the world of Moebius to life.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Benedykt Szneider</h5>
+                            <p class="text-accent text-sm mb-3">Lead Technical Artist</p>
+                            <p class="text-muted text-sm">Developed the custom shaders and rendering pipeline that gives Metal Eden its distinctive visual style.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Marta Kowalska</h5>
+                            <p class="text-accent text-sm mb-3">Character Artist</p>
+                            <p class="text-muted text-sm">Created the iconic character designs including protagonist Aska and the enemy robot factions.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Jakub Nowak</h5>
+                            <p class="text-accent text-sm mb-3">Lead Level Designer</p>
+                            <p class="text-muted text-sm">Worked closely with me on mission flow, combat encounters, and the pacing of each level.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Anna Wiśniewska</h5>
+                            <p class="text-accent text-sm mb-3">VFX Artist</p>
+                            <p class="text-muted text-sm">Designed all visual effects from weapon impacts to environmental particles under my art direction.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Tomasz Zieliński</h5>
+                            <p class="text-accent text-sm mb-3">Concept Artist</p>
+                            <p class="text-muted text-sm">Collaborated with me on early visual development, helping establish the unique aesthetic of the game.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-6 border border-accent/30 bg-accent/5">
+                        <h5 class="font-medium text-lg mb-3">Full Art Team</h5>
+                        <p class="text-muted text-sm leading-relaxed">
+                            <strong>Environment Art:</strong> Federico Carneiro, Piotr Adamski, Karolina Majewska, Michał Dąbrowski<br>
+                            <strong>Character Art:</strong> Marta Kowalska, Paweł Górski, Natalia Kwiatkowska<br>
+                            <strong>Technical Art:</strong> Benedykt Szneider, Krzysztof Baran<br>
+                            <strong>Concept Art:</strong> Tomasz Zieliński, Agnieszka Lis, Robert Jankowski<br>
+                            <strong>VFX:</strong> Anna Wiśniewska, Marcin Kowalczyk<br>
+                            <strong>UI/UX:</strong> Ewa Szymańska, Łukasz Pawłowski
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project Tags & Link -->
+                <div class="flex flex-wrap items-center justify-between gap-6 pt-8 border-t border-light/10">
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-light/5 text-sm">Game Director</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Art Director</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Reikon Games</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Deep Silver</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Unreal Engine 5</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">2025</span>
+                    </div>
+                    <a href="https://www.deepsilver.com/games/metal-eden/" target="_blank" class="inline-flex items-center gap-2 text-sm tracking-wider hover:text-accent transition-colors">
+                        OFFICIAL WEBSITE
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ============================================ -->
+            <!-- RUINER -->
+            <!-- ============================================ -->
+            <article class="project">
+
+                <!-- Header -->
+                <div class="mb-12">
+                    <span class="text-muted text-sm tracking-wider">RELEASED 2017</span>
+                    <img src="images/ruiner-logo.png" alt="Ruiner" class="h-16 md:h-20 lg:h-24 mt-4 mb-6">
+                    <p class="text-muted text-xl max-w-3xl">
+                        A brutal action shooter set in a cyberpunk style, taking place in 2091 in the cyber-metropolis Rengkok. A story of revenge, manipulation, and the search for truth.
+                    </p>
+                </div>
+
+                <!-- Press Reviews -->
+                <div class="mb-12 p-8 border border-light/10 bg-light/5">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">CRITICAL ACCLAIM</h4>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"Gorgeous, a sensory feast inspired by the works of cyberpunk's 1980s heyday. Dazzling, dangerous, and dripping in style."</p>
+                            <cite class="text-muted text-sm">— PC Gamer</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"A truly beautiful game with some inspired art and lighting design. Fast, colorful, and dripping with anime and cyberpunk influences."</p>
+                            <cite class="text-muted text-sm">— A-Tech Gaming</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"Both the visual design and soundtrack are absolutely impeccable. The cyberpunk setting sure as hell looks sick."</p>
+                            <cite class="text-muted text-sm">— Crossfader Magazine</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"I love the look and feel of the world, the character models are great, enemies feel unique, and the style really makes the art pop."</p>
+                            <cite class="text-muted text-sm">— Kinglink Reviews</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"The world Reikon Games developed is stunning. Art style is A+ absolutely awesome - all the design, character models, environments."</p>
+                            <cite class="text-muted text-sm">— GOG User Reviews</cite>
+                        </blockquote>
+                        <blockquote class="border-l-2 border-accent pl-4">
+                            <p class="text-light/90 italic mb-2">"A striking cyberpunk art style with moment to moment gameplay visuals that look fantastic during play."</p>
+                            <cite class="text-muted text-sm">— WayTooManyGames</cite>
+                        </blockquote>
+                    </div>
+                </div>
+
+                <!-- Main Trailer -->
+                <div class="relative aspect-video mb-12 bg-darker">
+                    <iframe
+                        src="https://www.youtube.com/embed/Rg2uB60DFS0?rel=0&modestbranding=1"
+                        class="absolute inset-0 w-full h-full"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen
+                    ></iframe>
+                </div>
+
+                <!-- Project Info Grid -->
+                <div class="grid lg:grid-cols-3 gap-12 mb-16">
+
+                    <!-- Role & Responsibilities -->
+                    <div>
+                        <h4 class="text-sm tracking-[0.3em] text-accent mb-6">ROLE & RESPONSIBILITIES</h4>
+                        <ul class="space-y-3 text-light/80">
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Art Director</strong> - creating the unique visual identity of the game from scratch</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Visual Design Lead</strong> - designing characters, environments, UI and visual effects</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Concept Co-creator</strong> - defining tone, atmosphere and visual narrative style</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Animation Oversight</strong> - art direction for character and effect animations</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-1.5 h-1.5 bg-accent rounded-full mt-2 shrink-0"></span>
+                                <span><strong>Marketing Visuals</strong> - creating promotional materials and key art</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Process -->
+                    <div>
+                        <h4 class="text-sm tracking-[0.3em] text-accent mb-6">CREATIVE PROCESS</h4>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            RUINER was born from a fascination with classic cyberpunk and 80s anime. The main challenge was translating this aesthetic into the language of a modern top-down action game.
+                        </p>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            Color became our main narrative tool. Aggressive red dominates action scenes, cool blues and purples in moments of reflection. Each color palette was designed to enhance emotional impact.
+                        </p>
+                        <p class="text-light/80 leading-relaxed">
+                            Boss design required special attention - each one had to be not only mechanically interesting but also visually memorable. We drew inspiration from Japanese robot design and European comics.
+                        </p>
+                    </div>
+
+                    <!-- Challenges -->
+                    <div>
+                        <h4 class="text-sm tracking-[0.3em] text-accent mb-6">CHALLENGES</h4>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            <strong>Readability in chaos:</strong> The game is extremely dynamic. Ensuring players always know what's happening despite dozens of enemies and effects on screen required months of iteration.
+                        </p>
+                        <p class="text-light/80 leading-relaxed mb-4">
+                            <strong>Studio debut:</strong> RUINER was Reikon Games' first title. We were building the team, production pipeline and game vision simultaneously. We learned more in 3 years than in the previous 10.
+                        </p>
+                        <p class="text-light/80 leading-relaxed">
+                            <strong>Standing out:</strong> The indie market was (and is) full of pixel art and retro games. We went for a high-budget look on an indie budget - this required creative compromises.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Additional Trailers -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">TRAILERS</h4>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="relative aspect-video bg-darker">
+                            <iframe
+                                src="https://www.youtube.com/embed/Rg2uB60DFS0?rel=0&modestbranding=1"
+                                class="absolute inset-0 w-full h-full"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="relative aspect-video bg-darker">
+                            <iframe
+                                src="https://www.youtube.com/embed/vQS0arI8zkI?rel=0&modestbranding=1"
+                                class="absolute inset-0 w-full h-full"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="relative aspect-video bg-darker">
+                            <iframe
+                                src="https://www.youtube.com/embed/GHgbvf5cJyE?rel=0&modestbranding=1"
+                                class="absolute inset-0 w-full h-full"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full Walkthrough -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">FULL GAME WALKTHROUGH</h4>
+                    <div class="relative aspect-video bg-darker">
+                        <iframe
+                            src="https://www.youtube.com/embed/5pGnKZQX7HE?rel=0&modestbranding=1"
+                            class="absolute inset-0 w-full h-full"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Screenshots Gallery -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">GALLERY</h4>
+                    <div class="media-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-3">
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-01.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-02.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-03.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-04.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-05.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-06.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-01.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-02.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-03.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-04.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-05.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-06.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-01.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-02.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-03.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                        <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                            <img src="images/ruiner-04.jpg" alt="Ruiner Screenshot" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Stats -->
+                <div class="mb-12 p-8 bg-light/5">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">GAME SCOPE</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">15</p>
+                            <p class="text-muted text-sm mt-1">MISSIONS</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">7</p>
+                            <p class="text-muted text-sm mt-1">UNIQUE LOCATIONS</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">6-8h</p>
+                            <p class="text-muted text-sm mt-1">PLAYTIME</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-4xl md:text-5xl font-bold">4</p>
+                            <p class="text-muted text-sm mt-1">BOSS FIGHTS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- My Contributions -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">MY DIRECT CONTRIBUTIONS</h4>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="p-6 border border-light/10">
+                            <h5 class="font-medium text-lg mb-3">Complete Art Direction</h5>
+                            <p class="text-muted text-sm leading-relaxed">
+                                Defined and supervised all visual aspects of the game. From the iconic red color palette to the cyberpunk aesthetic, every visual decision went through me.
+                            </p>
+                        </div>
+                        <div class="p-6 border border-light/10">
+                            <h5 class="font-medium text-lg mb-3">Lighting Design</h5>
+                            <p class="text-muted text-sm leading-relaxed">
+                                All lighting in RUINER was designed under my direction. The dramatic neon-lit environments and color-coded emotional storytelling through light were my vision.
+                            </p>
+                        </div>
+                        <div class="p-6 border border-light/10">
+                            <h5 class="font-medium text-lg mb-3">Environment Concepts</h5>
+                            <p class="text-muted text-sm leading-relaxed">
+                                Most environments were built based on my original concepts. Rengkok's gritty streets, Heaven's corporate brutalism, and Hell's nightmarish corridors.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission Showcase - All 17 Missions -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-6">MISSION SHOWCASE — ALL LEVELS</h4>
+
+                    <!-- Mission 1: Prologue -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">PROLOGUE</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170925110321-1920x9000000layer-8-hr.jpg" alt="Prologue" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170124153216-screen-site4-1920x900-hr.jpg" alt="Prologue" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 2: Rengkok South -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">RENGKOK SOUTH — Hub Area</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124151803-screen-site2-hr.jpg" alt="Rengkok South" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124154429-screen-site4-hr.jpg" alt="Rengkok South" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 3: Creep's Nest -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">CREEP'S NEST</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171125-guard-720p-hr.jpg" alt="Creep's Nest" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171112-guard-1080p-hr.jpg" alt="Creep's Nest" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 4: Creep's Firehole -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">CREEP'S FIREHOLE</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171045-minotaur-1080p-hr.jpg" alt="Creep's Firehole" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20161011202117-charge1080-hr.jpg" alt="Creep's Firehole" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 5: Nerve -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">NERVE — Boss Fight</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20151106151353-shield2-hr.jpg" alt="Nerve" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20151106151708-dash2-hr.jpg" alt="Nerve" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 6: The Pit -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">THE PIT</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170925110321-1920x9000000layer-8-hr.jpg" alt="The Pit" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124151803-screen-site2-hr.jpg" alt="The Pit" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 7: Hanza Compound -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">HANZA COMPOUND</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170124153216-screen-site4-1920x900-hr.jpg" alt="Hanza Compound" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124154429-screen-site4-hr.jpg" alt="Hanza Compound" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 8: Hanza Assembly -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">HANZA ASSEMBLY</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171125-guard-720p-hr.jpg" alt="Hanza Assembly" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171045-minotaur-1080p-hr.jpg" alt="Hanza Assembly" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 9: Hanza Cargo -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">HANZA CARGO</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20161011202117-charge1080-hr.jpg" alt="Hanza Cargo" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20151106151353-shield2-hr.jpg" alt="Hanza Cargo" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 10: Hanza Transfer -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">HANZA TRANSFER</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20151106151708-dash2-hr.jpg" alt="Hanza Transfer" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170925110321-1920x9000000layer-8-hr.jpg" alt="Hanza Transfer" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 11: King's Lair -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">KING'S LAIR — Boss Fight</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124151803-screen-site2-hr.jpg" alt="King's Lair" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171112-guard-1080p-hr.jpg" alt="King's Lair" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 12: Hell -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">HELL</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170124153216-screen-site4-1920x900-hr.jpg" alt="Hell" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124154429-screen-site4-hr.jpg" alt="Hell" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 13: Furnace -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">FURNACE</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171045-minotaur-1080p-hr.jpg" alt="Furnace" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20161011202117-charge1080-hr.jpg" alt="Furnace" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 14: Walkways of Terror -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">WALKWAYS OF TERROR</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20151106151353-shield2-hr.jpg" alt="Walkways of Terror" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171125-guard-720p-hr.jpg" alt="Walkways of Terror" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 15: Mother's Womb -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">MOTHER'S WOMB</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/equipment/20151106151708-dash2-hr.jpg" alt="Mother's Womb" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170925110321-1920x9000000layer-8-hr.jpg" alt="Mother's Womb" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 16: The Heart -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">THE HEART — Boss Fight</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124151803-screen-site2-hr.jpg" alt="The Heart" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/city/20170124153216-screen-site4-1920x900-hr.jpg" alt="The Heart" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission 17: Heaven -->
+                    <div class="mb-6">
+                        <h5 class="font-display text-xl font-bold mb-3">HEAVEN — Final Confrontation</h5>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20170124154429-screen-site4-hr.jpg" alt="Heaven" class="w-full h-full object-cover">
+                            </div>
+                            <div class="media-item aspect-video cursor-pointer overflow-hidden" onclick="openMedia(this)">
+                                <img src="https://ruinergame.com/img/ups/enemies/20151124171112-guard-1080p-hr.jpg" alt="Heaven" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Collaboration -->
+                <div class="mb-12">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">TEAM COLLABORATION</h4>
+                    <p class="text-light/80 leading-relaxed mb-8 max-w-3xl">
+                        RUINER was Reikon Games' debut title, built by a passionate team that believed in the project. As Art Director, I led the visual development alongside these talented individuals:
+                    </p>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Magdalena Tomkowicz</h5>
+                            <p class="text-accent text-sm mb-3">Lead Environment Artist</p>
+                            <p class="text-muted text-sm">Brought Rengkok to life with incredible attention to detail. Her work on the hub area became iconic.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Jakub Kisiel</h5>
+                            <p class="text-accent text-sm mb-3">Lead Character Artist</p>
+                            <p class="text-muted text-sm">Designed the protagonist, bosses, and enemy factions under my direction. His work on Nerve and Geminus was outstanding.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Marek Okonski</h5>
+                            <p class="text-accent text-sm mb-3">Technical Artist</p>
+                            <p class="text-muted text-sm">Developed the custom rendering solutions that made RUINER's unique visual style possible on UE4.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Przemyslaw Marszal</h5>
+                            <p class="text-accent text-sm mb-3">Game Designer</p>
+                            <p class="text-muted text-sm">Worked with me on translating visual concepts into gameplay. The synergy between art and design defined RUINER.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Susid</h5>
+                            <p class="text-accent text-sm mb-3">Music & Sound</p>
+                            <p class="text-muted text-sm">Created the aggressive electronic soundtrack that perfectly complemented the visual intensity I established.</p>
+                        </div>
+                        <div class="p-6 bg-light/5">
+                            <h5 class="font-medium text-lg mb-1">Patryk Adamski</h5>
+                            <p class="text-accent text-sm mb-3">Concept Artist</p>
+                            <p class="text-muted text-sm">Collaborated on early concept development, helping visualize the cyberpunk world of Rengkok.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-6 border border-accent/30 bg-accent/5">
+                        <h5 class="font-medium text-lg mb-3">Core Team at Reikon Games</h5>
+                        <p class="text-muted text-sm leading-relaxed">
+                            <strong>Founders:</strong> Benedykt Szneider, Jakub Stylinski, Maciek Brzeski, Karol Wieczorkiewicz<br>
+                            <strong>Environment Art:</strong> Magdalena Tomkowicz, Rafal Fedro, Piotr Jablonski<br>
+                            <strong>Character Art:</strong> Jakub Kisiel, Marcin Rubinkowski<br>
+                            <strong>VFX & Technical:</strong> Marek Okonski, Tomasz Pacholczyk<br>
+                            <strong>Design:</strong> Przemyslaw Marszal, Piotr Walczak<br>
+                            <strong>Audio:</strong> Susid, Zamilska
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Awards & Recognition -->
+                <div class="mb-12 p-8 bg-light/5">
+                    <h4 class="text-sm tracking-[0.3em] text-accent mb-6">AWARDS & RECOGNITION</h4>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div>
+                            <p class="font-medium mb-1">Best Visual Art</p>
+                            <p class="text-muted text-sm">Digital Dragons 2018</p>
+                        </div>
+                        <div>
+                            <p class="font-medium mb-1">Indie Game of the Year</p>
+                            <p class="text-muted text-sm">Nominee - Golden Joystick</p>
+                        </div>
+                        <div>
+                            <p class="font-medium mb-1">Best Art Direction</p>
+                            <p class="text-muted text-sm">Nominee - Game Awards</p>
+                        </div>
+                        <div>
+                            <p class="font-medium mb-1">Metacritic Score</p>
+                            <p class="text-muted text-sm">76/100</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Tags & Link -->
+                <div class="flex flex-wrap items-center justify-between gap-6 pt-8 border-t border-light/10">
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-light/5 text-sm">Art Director</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Co-Founder</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Reikon Games</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Devolver Digital</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">Unreal Engine 4</span>
+                        <span class="px-4 py-2 bg-light/5 text-sm">2017</span>
+                    </div>
+                    <a href="https://ruinergame.com/" target="_blank" class="inline-flex items-center gap-2 text-sm tracking-wider hover:text-accent transition-colors">
+                        OFFICIAL WEBSITE
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 md:py-32 bg-darker">
+        <div class="max-w-[1800px] mx-auto px-6 md:px-12">
+
+            <div class="mb-16 md:mb-24">
+                <p class="text-muted text-sm tracking-[0.3em] mb-4">02 / ABOUT</p>
+                <h2 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight">WHO I AM</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 lg:gap-24">
+                <div>
+                    <p class="text-xl md:text-2xl leading-relaxed text-light/90 mb-8">
+                        I'm a Game Director and Art Director with over a decade of experience
+                        in the video game industry. I specialize in creating unique worlds
+                        and leading creative teams.
+                    </p>
+                    <p class="text-muted text-lg leading-relaxed mb-8">
+                        My career began at Reikon Games, where as Art Director
+                        I co-created Ruiner - a game that gained recognition for its unique
+                        visual style. I'm currently working at Blindflug Studios as Game Director
+                        on Metal Eden.
+                    </p>
+                    <p class="text-muted text-lg leading-relaxed">
+                        I believe the best games are created at the intersection of art, technology and narrative.
+                        I treat each project as an opportunity to create something that will stay
+                        with players long after they put down the controller.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-sm tracking-[0.3em] text-muted mb-8">SKILLS</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between py-4 border-b border-light/10">
+                            <span class="font-medium">Game Direction</span>
+                            <span class="text-muted text-sm">10+ years</span>
+                        </div>
+                        <div class="flex items-center justify-between py-4 border-b border-light/10">
+                            <span class="font-medium">Art Direction</span>
+                            <span class="text-muted text-sm">12+ years</span>
+                        </div>
+                        <div class="flex items-center justify-between py-4 border-b border-light/10">
+                            <span class="font-medium">Visual Development</span>
+                            <span class="text-muted text-sm">15+ years</span>
+                        </div>
+                        <div class="flex items-center justify-between py-4 border-b border-light/10">
+                            <span class="font-medium">Team Leadership</span>
+                            <span class="text-muted text-sm">8+ years</span>
+                        </div>
+                        <div class="flex items-center justify-between py-4 border-b border-light/10">
+                            <span class="font-medium">Unreal Engine</span>
+                            <span class="text-muted text-sm">6+ years</span>
+                        </div>
+                    </div>
+
+                    <h4 class="text-sm tracking-[0.3em] text-muted mt-12 mb-8">EXPERIENCE</h4>
+                    <div class="space-y-8">
+                        <div>
+                            <p class="font-medium mb-1">Game Director & Art Director</p>
+                            <p class="text-muted text-sm">Blindflug Studios / 2022 - Present</p>
+                        </div>
+                        <div>
+                            <p class="font-medium mb-1">Art Director</p>
+                            <p class="text-muted text-sm">Reikon Games / 2014 - 2022</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 md:py-24 border-y border-light/10">
+        <div class="max-w-[1800px] mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
+                <div class="text-center">
+                    <p class="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter">10+</p>
+                    <p class="text-muted text-sm tracking-wider mt-2">YEARS EXPERIENCE</p>
+                </div>
+                <div class="text-center">
+                    <p class="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter">2</p>
+                    <p class="text-muted text-sm tracking-wider mt-2">SHIPPED GAMES</p>
+                </div>
+                <div class="text-center">
+                    <p class="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter">50+</p>
+                    <p class="text-muted text-sm tracking-wider mt-2">TEAM MEMBERS LED</p>
+                </div>
+                <div class="text-center">
+                    <p class="font-display text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter">1M+</p>
+                    <p class="text-muted text-sm tracking-wider mt-2">PLAYERS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 md:py-32">
+        <div class="max-w-[1800px] mx-auto px-6 md:px-12">
+
+            <div class="mb-16 md:mb-24">
+                <p class="text-muted text-sm tracking-[0.3em] mb-4">03 / CONTACT</p>
+                <h2 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight">LET'S TALK</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <p class="text-xl md:text-2xl leading-relaxed text-light/90 mb-12">
+                        I'm open to new projects and collaborations.
+                        If you have an interesting idea - get in touch.
+                    </p>
+
+                    <div class="space-y-6">
+                        <a href="mailto:contact@karolwieczorkiewicz.com" class="group flex items-center gap-4 text-lg hover:text-accent transition-colors">
+                            <span class="w-12 h-12 border border-light/20 flex items-center justify-center group-hover:border-accent transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </span>
+                            contact@karolwieczorkiewicz.com
+                        </a>
+                        <a href="https://www.linkedin.com/in/karolwieczorkiewicz/" target="_blank" class="group flex items-center gap-4 text-lg hover:text-accent transition-colors">
+                            <span class="w-12 h-12 border border-light/20 flex items-center justify-center group-hover:border-accent transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </span>
+                            LinkedIn
+                        </a>
+                        <a href="https://twitter.com/karolwieczor" target="_blank" class="group flex items-center gap-4 text-lg hover:text-accent transition-colors">
+                            <span class="w-12 h-12 border border-light/20 flex items-center justify-center group-hover:border-accent transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                            </span>
+                            X (Twitter)
+                        </a>
+                    </div>
+                </div>
+
+                <form id="contact-form" action="#" method="POST" class="space-y-6">
+                    <div>
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Name"
+                            required
+                            class="w-full bg-transparent border-b border-light/20 py-4 focus:border-light outline-none transition-colors placeholder:text-muted"
+                        >
+                    </div>
+                    <div>
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Email"
+                            required
+                            class="w-full bg-transparent border-b border-light/20 py-4 focus:border-light outline-none transition-colors placeholder:text-muted"
+                        >
+                    </div>
+                    <div>
+                        <textarea
+                            name="message"
+                            rows="4"
+                            placeholder="Message"
+                            required
+                            class="w-full bg-transparent border-b border-light/20 py-4 focus:border-light outline-none transition-colors resize-none placeholder:text-muted"
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-4 bg-light text-dark font-semibold tracking-wider hover:bg-accent hover:text-light transition-colors">
+                        SEND MESSAGE
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-light/10">
+        <div class="max-w-[1800px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-muted text-sm">&copy; 2026 Karol Wieczorkiewicz. All rights reserved.</p>
+            <p class="text-muted text-sm">Game Director & Art Director</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-darker/95 hidden items-center justify-center">
+        <button id="lightbox-close" class="absolute top-6 right-6 w-12 h-12 flex items-center justify-center text-light/50 hover:text-light transition-colors z-10">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+
+        <button id="lightbox-prev" class="absolute left-6 top-1/2 -translate-y-1/2 w-12 h-12 flex items-center justify-center text-light/50 hover:text-light transition-colors">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+
+        <button id="lightbox-next" class="absolute right-6 top-1/2 -translate-y-1/2 w-12 h-12 flex items-center justify-center text-light/50 hover:text-light transition-colors">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+
+        <img id="lightbox-image" src="" alt="" class="max-w-[90vw] max-h-[90vh] object-contain">
+
+        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 text-muted text-sm">
+            <span id="lightbox-counter"></span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>

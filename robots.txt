@@ -1,0 +1,4 @@
+# Prevent search engine indexing
+# This portfolio contains confidential materials
+User-agent: *
+Disallow: /

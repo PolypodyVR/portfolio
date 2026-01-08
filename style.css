@@ -1,0 +1,342 @@
+/* ============================================
+   KAROL WIECZORKIEWICZ PORTFOLIO
+   Modern Typographic Design
+   ============================================ */
+
+/* ===========================================
+   BASE STYLES
+   =========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background: rgba(255, 61, 0, 0.3);
+    color: #fff;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* ===========================================
+   ANIMATIONS
+   =========================================== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animation-delay-1 {
+    animation-delay: 0.15s;
+    opacity: 0;
+}
+
+.animation-delay-2 {
+    animation-delay: 0.3s;
+    opacity: 0;
+}
+
+.animation-delay-3 {
+    animation-delay: 0.45s;
+    opacity: 0;
+}
+
+/* Scroll-triggered animations */
+.reveal {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.animate {
+    opacity: 0;
+    transform: translateY(60px);
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===========================================
+   NAVIGATION
+   =========================================== */
+#nav {
+    background: transparent;
+}
+
+#nav.scrolled {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #fff;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Mobile Menu Toggle */
+#menu-toggle.active span:first-child {
+    transform: translateY(4px) rotate(45deg);
+}
+
+#menu-toggle.active span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+}
+
+/* ===========================================
+   HERO SECTION
+   =========================================== */
+#hero {
+    position: relative;
+}
+
+#hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(to top, #0a0a0a, transparent);
+    pointer-events: none;
+}
+
+/* ===========================================
+   MEDIA ITEMS
+   =========================================== */
+.media-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.media-item::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.3s ease;
+}
+
+.media-item:hover::after {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.media-item img {
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.media-item:hover img {
+    transform: scale(1.05);
+}
+
+/* ===========================================
+   LIGHTBOX
+   =========================================== */
+#lightbox {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+#lightbox.active {
+    opacity: 1;
+    visibility: visible;
+    display: flex;
+}
+
+#lightbox-image {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+#lightbox.active #lightbox-image {
+    animation: fadeUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ===========================================
+   FORM STYLES
+   =========================================== */
+input, textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-bottom-color: #fff;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #888;
+}
+
+button[type="submit"] {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+/* ===========================================
+   PROJECT SECTIONS
+   =========================================== */
+.project {
+    position: relative;
+}
+
+.project::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.project:hover::before {
+    opacity: 1;
+}
+
+/* ===========================================
+   STATS COUNTER
+   =========================================== */
+.stat-number {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ===========================================
+   RESPONSIVE
+   =========================================== */
+@media (max-width: 768px) {
+    .font-display {
+        letter-spacing: -0.02em;
+    }
+}
+
+@media (max-width: 640px) {
+    #lightbox-prev,
+    #lightbox-next {
+        display: none;
+    }
+}
+
+/* ===========================================
+   REDUCED MOTION
+   =========================================== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* ===========================================
+   FOCUS STATES
+   =========================================== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #ff3d00;
+    outline-offset: 4px;
+}
+
+/* ===========================================
+   PRINT STYLES
+   =========================================== */
+@media print {
+    #password-overlay,
+    #lightbox,
+    #nav,
+    #mobile-menu {
+        display: none !important;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+    }
+}
